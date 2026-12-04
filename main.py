@@ -31,7 +31,8 @@ STORY = (
     "Sekarang giliran mereka.'"
     "\n\n"
     "Di ujung gang, lampu minyak itu tetap tergantung -- kosong, berdebu, "
-    "dan tidak lagi dibutuhkan."
+    "dan tidak lagi dibutuhkan. Malam itu, seekor kunang-kunang hinggap di "
+    "tangan Lastri yang keriput. Ia menatapnya lama, lalu membiarkannya terbang."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
